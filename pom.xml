@@ -5,12 +5,12 @@
 	<parent>
 		<groupId>org.springframework.boot</groupId>
 		<artifactId>spring-boot-starter-parent</artifactId>
-		<version>4.1.1</version>
+		<version>4.2.0</version>
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>com.techvika</groupId>
 	<artifactId>techvika-user-service</artifactId>
-	<version>4.1.1-SNAPSHOT</version>
+	<version>0.0.1-RELEASE</version>
 	<name/>
 	<description/>
 	<url/>
@@ -28,8 +28,9 @@
 	</scm>
 	<properties>
 		<java.version>21</java.version>
-		<spring-cloud.version>2025.1.3</spring-cloud.version>
-		<spring-security.version>7.1.1</spring-security.version>
+		<spring-cloud.version>2026.0.0</spring-cloud.version>
+		<!--	<org.springdoc.version>3.2.0</org.springdoc.version> -->
+        <!--	<spring-security.version>7.1.1</spring-security.version> -->
 	</properties>
 	<dependencies>
 		<dependency>
@@ -60,10 +61,11 @@
 			<groupId>org.springframework.boot</groupId>
 			<artifactId>spring-boot-starter-webmvc</artifactId>
 		</dependency>
+		<!-- Source: https://mvnrepository.com/artifact/org.springdoc/springdoc-openapi-starter-webmvc-ui -->
 		<dependency>
 			<groupId>org.springdoc</groupId>
 			<artifactId>springdoc-openapi-starter-webmvc-ui</artifactId>
-			<version>3.0.3</version>
+			<version>3.2.0</version>
 		</dependency>
 		<dependency>
 			<groupId>org.springframework.boot</groupId>
